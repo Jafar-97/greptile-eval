@@ -1,0 +1,150 @@
+{
+  "repo": "Jafar-97/rwx-migrate",
+  "timestamp": "2026-04-02T22:05:58.683198",
+  "mode": "mock_demo",
+  "summary": {
+    "passed": 5,
+    "total": 5,
+    "score": 1.0,
+    "grade": "A"
+  },
+  "results": [
+    {
+      "test": {
+        "id": "T001",
+        "category": "architecture",
+        "question": "What is the main purpose of this repository?",
+        "must_contain": [
+          "migrate",
+          "github actions",
+          "rwx"
+        ],
+        "must_not_contain": [
+          "django",
+          "react",
+          "kubernetes"
+        ],
+        "weight": 1.0
+      },
+      "answer": "This repository is a CLI tool called rwx-migrate that automatically converts GitHub Actions workflows to RWX tasks.yml format. It helps engineering teams migrate their CI/CD pipelines to the RWX platform.",
+      "scoring": {
+        "score": 1.0,
+        "passed": true,
+        "keywords_found": [
+          "migrate",
+          "github actions",
+          "rwx"
+        ],
+        "keywords_missing": [],
+        "false_positives": []
+      }
+    },
+    {
+      "test": {
+        "id": "T002",
+        "category": "code_understanding",
+        "question": "What Python libraries does this project use?",
+        "must_contain": [
+          "yaml",
+          "python"
+        ],
+        "must_not_contain": [
+          "npm",
+          "java",
+          "ruby"
+        ],
+        "weight": 1.0
+      },
+      "answer": "The project uses the following Python libraries: yaml (PyYAML) for parsing workflow files, argparse for CLI argument handling, pathlib for file system operations, and typing for type hints.",
+      "scoring": {
+        "score": 1.0,
+        "passed": true,
+        "keywords_found": [
+          "yaml",
+          "python"
+        ],
+        "keywords_missing": [],
+        "false_positives": []
+      }
+    },
+    {
+      "test": {
+        "id": "T003",
+        "category": "functionality",
+        "question": "How does the migration tool convert GitHub Actions jobs to RWX tasks?",
+        "must_contain": [
+          "task",
+          "dag",
+          "job"
+        ],
+        "must_not_contain": [
+          "kubernetes",
+          "terraform"
+        ],
+        "weight": 1.5
+      },
+      "answer": "The migration tool converts GitHub Actions jobs to RWX tasks by parsing each job in the workflow YAML, inferring dependencies from the 'needs' field to build a DAG structure, and mapping each job to an RWX task with proper 'after' dependencies, machine config, and run commands.",
+      "scoring": {
+        "score": 1.0,
+        "passed": true,
+        "keywords_found": [
+          "task",
+          "dag",
+          "job"
+        ],
+        "keywords_missing": [],
+        "false_positives": []
+      }
+    },
+    {
+      "test": {
+        "id": "T004",
+        "category": "code_understanding",
+        "question": "What is the infer_runner function used for?",
+        "must_contain": [
+          "runner",
+          "ubuntu",
+          "machine"
+        ],
+        "must_not_contain": [],
+        "weight": 1.0
+      },
+      "answer": "The infer_runner function maps GitHub Actions runner labels like 'ubuntu-latest' to RWX machine configurations like 'ubuntu22.04-medium'. It handles ubuntu, macos, and windows runner types.",
+      "scoring": {
+        "score": 1.0,
+        "passed": true,
+        "keywords_found": [
+          "runner",
+          "ubuntu",
+          "machine"
+        ],
+        "keywords_missing": [],
+        "false_positives": []
+      }
+    },
+    {
+      "test": {
+        "id": "T005",
+        "category": "architecture",
+        "question": "What output files does the tool generate?",
+        "must_contain": [
+          "tasks.yml",
+          "migration"
+        ],
+        "must_not_contain": [],
+        "weight": 1.0
+      },
+      "answer": "The tool generates two output files: tasks.yml which is the converted RWX workflow ready to run, and MIGRATION_PLAYBOOK.md which contains a before/after comparison, estimated speedup, simplification wins, and a cutover checklist.",
+      "scoring": {
+        "score": 1.0,
+        "passed": true,
+        "keywords_found": [
+          "tasks.yml",
+          "migration"
+        ],
+        "keywords_missing": [],
+        "false_positives": []
+      }
+    }
+  ]
+}
