@@ -67,4 +67,4 @@ pip3 install requests
 ```
 
 ---
-Built by Jafar — Cincinnati, OH
+Built by Jafar - Cincinnati, OH
